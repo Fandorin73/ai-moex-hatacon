@@ -19,7 +19,7 @@ app:
     max-tokens: 800
   output-dir: ./output
   bot-detection:
-    score-threshold: 0.6
+    score-threshold: 0.35
     min-trades-for-analysis: 5
 
 server:

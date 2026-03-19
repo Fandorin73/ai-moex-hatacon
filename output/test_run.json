@@ -1,20 +1,20 @@
 {
   "test_execution_date" : "2026-03-19",
   "find_top_traders_result" : [ {
-    "profile_id" : "0x2eb5714ff6f20f5f9f7662c556dbef5e1c9bf4d4",
-    "pnl" : 392889.0036225828,
+    "profile_id" : "0xe594336603f4fb5d3ba4125a67021ab3b4347052",
+    "pnl" : 1129039.7895059222,
     "is_bot" : false
   }, {
-    "profile_id" : "0xb27bc932bf8110d8f78e55da7d5f0497a18b5b82",
-    "pnl" : 65785.11343651735,
+    "profile_id" : "0x1f0ebc543b2d411f66947041625c0aa1ce61cf86",
+    "pnl" : 549086.3800532568,
     "is_bot" : false
   }, {
-    "profile_id" : "0x37c94ea1b44e01b18a1ce3ab6f8002bd6b9d7e6d",
-    "pnl" : 54791.69017393951,
+    "profile_id" : "0xd111ced402bac802f74606deca83bbf6a1eaaf32",
+    "pnl" : 32851.24738087158,
     "is_bot" : false
   } ],
   "analyze_trader_strategy_result" : {
-    "profile_id" : "0x2eb5714ff6f20f5f9f7662c556dbef5e1c9bf4d4",
+    "profile_id" : "0xe594336603f4fb5d3ba4125a67021ab3b4347052",
     "strategy_description" : "Trader focuses on short-term market movements using systematic position sizing.",
     "risk_level" : "Medium",
     "risk_justification" : "Moderate position sizes with diversification across multiple markets.",
@@ -22,20 +22,20 @@
     "is_bot" : false
   },
   "generate_batch_report_result" : [ {
-    "profile_id" : "0x2eb5714ff6f20f5f9f7662c556dbef5e1c9bf4d4",
-    "pnl" : 392889.0036225828,
+    "profile_id" : "0xe594336603f4fb5d3ba4125a67021ab3b4347052",
+    "pnl" : 1129039.7895059222,
     "risk_level" : "Medium",
     "success_score" : 6,
     "is_bot" : false
   }, {
-    "profile_id" : "0xb27bc932bf8110d8f78e55da7d5f0497a18b5b82",
-    "pnl" : 65813.7522654473,
+    "profile_id" : "0x1f0ebc543b2d411f66947041625c0aa1ce61cf86",
+    "pnl" : 549086.3800532568,
     "risk_level" : "Medium",
     "success_score" : 6,
     "is_bot" : false
   }, {
-    "profile_id" : "0x37c94ea1b44e01b18a1ce3ab6f8002bd6b9d7e6d",
-    "pnl" : 54791.785912807085,
+    "profile_id" : "0xd111ced402bac802f74606deca83bbf6a1eaaf32",
+    "pnl" : 32874.00815922556,
     "risk_level" : "Medium",
     "success_score" : 6,
     "is_bot" : false

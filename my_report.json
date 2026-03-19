@@ -1,0 +1,13 @@
+[ {
+  "endpoint" : "find_top_traders",
+  "architecture_description" : "Агрегация активных кошельков из последних глобальных сделок через data-api.polymarket.com/trades. Для каждого адреса вычисляется суммарный PnL (открытые + закрытые позиции). Детекция ботов: анализ частоты сделок, стандартного отклонения цен, размеров и интервалов. Стек: Spring Boot, RestTemplate, Jackson.",
+  "implemented" : true
+}, {
+  "endpoint" : "analyze_trader_strategy",
+  "architecture_description" : "Сбор истории сделок и позиций трейдера через Polymarket Data API. Построение профиля: PnL, winrate, частота торговли, категории рынков. Отправка структурированного промпта в Claude API (claude-haiku-4-5). Парсинг JSON-ответа с полями: strategy_description, risk_level, success_score. Стек: Spring Boot, Anthropic REST API.",
+  "implemented" : true
+}, {
+  "endpoint" : "generate_batch_report",
+  "architecture_description" : "Последовательный вызов analyze_trader_strategy для каждого profile_id из списка. Параллельно вычисляется суммарный PnL через TraderEnrichmentService. Результаты объединяются в массив BatchReportEntry и сохраняются в performance_report.json. Стек: Spring Boot, Stream API.",
+  "implemented" : true
+} ]

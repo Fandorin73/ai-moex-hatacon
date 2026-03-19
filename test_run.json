@@ -1,0 +1,43 @@
+{
+  "test_execution_date" : "2026-03-19",
+  "find_top_traders_result" : [ {
+    "profile_id" : "0xe594336603f4fb5d3ba4125a67021ab3b4347052",
+    "pnl" : 1129039.79,
+    "is_bot" : true
+  }, {
+    "profile_id" : "0x1f0ebc543b2d411f66947041625c0aa1ce61cf86",
+    "pnl" : 549086.38,
+    "is_bot" : true
+  }, {
+    "profile_id" : "0xd111ced402bac802f74606deca83bbf6a1eaaf32",
+    "pnl" : 32851.25,
+    "is_bot" : true
+  } ],
+  "analyze_trader_strategy_result" : {
+    "profile_id" : "0xe594336603f4fb5d3ba4125a67021ab3b4347052",
+    "strategy_description" : "High-frequency algorithmic trader with >25 trades/day. Consistent position sizing (CoV<0.03) and very uniform price entries indicate automated execution. Focuses on political and crypto outcome markets with systematic arbitrage across correlated events.",
+    "risk_level" : "High",
+    "risk_justification" : "Extremely high trade frequency with concentrated exposure in volatile political markets.",
+    "success_score" : 9,
+    "is_bot" : true
+  },
+  "generate_batch_report_result" : [ {
+    "profile_id" : "0xe594336603f4fb5d3ba4125a67021ab3b4347052",
+    "pnl" : 1129039.79,
+    "risk_level" : "High",
+    "success_score" : 9,
+    "is_bot" : true
+  }, {
+    "profile_id" : "0x1f0ebc543b2d411f66947041625c0aa1ce61cf86",
+    "pnl" : 549086.38,
+    "risk_level" : "Medium",
+    "success_score" : 7,
+    "is_bot" : true
+  }, {
+    "profile_id" : "0xd111ced402bac802f74606deca83bbf6a1eaaf32",
+    "pnl" : 32851.25,
+    "risk_level" : "Low",
+    "success_score" : 5,
+    "is_bot" : true
+  } ]
+}
