@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: polymarket-analyst-mcp-server
+  ai:
+    mcp:
+      server:
+        name: polymarket-analyst
+        version: 1.0.0
+
+app:
+  polymarket:
+    data-api-base-url: https://data-api.polymarket.com
+    clob-api-base-url: https://clob.polymarket.com
+    request-timeout-ms: 15000
+    trade-discovery-limit: 500
+  anthropic:
+    api-key: ${ANTHROPIC_API_KEY:}
+    model: claude-haiku-4-5-20251001
+    max-tokens: 800
+  output-dir: ./output
+  bot-detection:
+    score-threshold: 0.6
+    min-trades-for-analysis: 5
+
+server:
+  port: 8080
