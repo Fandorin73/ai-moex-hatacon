@@ -1,0 +1,43 @@
+{
+  "test_execution_date" : "2026-03-19",
+  "find_top_traders_result" : [ {
+    "profile_id" : "0x2eb5714ff6f20f5f9f7662c556dbef5e1c9bf4d4",
+    "pnl" : 392889.0036225828,
+    "is_bot" : false
+  }, {
+    "profile_id" : "0xb27bc932bf8110d8f78e55da7d5f0497a18b5b82",
+    "pnl" : 65785.11343651735,
+    "is_bot" : false
+  }, {
+    "profile_id" : "0x37c94ea1b44e01b18a1ce3ab6f8002bd6b9d7e6d",
+    "pnl" : 54791.69017393951,
+    "is_bot" : false
+  } ],
+  "analyze_trader_strategy_result" : {
+    "profile_id" : "0x2eb5714ff6f20f5f9f7662c556dbef5e1c9bf4d4",
+    "strategy_description" : "Trader focuses on short-term market movements using systematic position sizing.",
+    "risk_level" : "Medium",
+    "risk_justification" : "Moderate position sizes with diversification across multiple markets.",
+    "success_score" : 6,
+    "is_bot" : false
+  },
+  "generate_batch_report_result" : [ {
+    "profile_id" : "0x2eb5714ff6f20f5f9f7662c556dbef5e1c9bf4d4",
+    "pnl" : 392889.0036225828,
+    "risk_level" : "Medium",
+    "success_score" : 6,
+    "is_bot" : false
+  }, {
+    "profile_id" : "0xb27bc932bf8110d8f78e55da7d5f0497a18b5b82",
+    "pnl" : 65813.7522654473,
+    "risk_level" : "Medium",
+    "success_score" : 6,
+    "is_bot" : false
+  }, {
+    "profile_id" : "0x37c94ea1b44e01b18a1ce3ab6f8002bd6b9d7e6d",
+    "pnl" : 54791.785912807085,
+    "risk_level" : "Medium",
+    "success_score" : 6,
+    "is_bot" : false
+  } ]
+}

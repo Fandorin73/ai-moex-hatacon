@@ -1,5 +1,5 @@
 target/
-output/
+# output/ — не игнорировать, нужны JSON-файлы для сдачи
 *.class
 *.jar
 *.war

@@ -1,0 +1,17 @@
+{
+  "generated_at" : "2026-03-19T14:24:28.706238200Z",
+  "metrics" : {
+    "find_top_traders" : {
+      "status" : "stable",
+      "latency" : "8926ms"
+    },
+    "analyze_trader_strategy" : {
+      "status" : "stable",
+      "latency" : "410ms"
+    },
+    "generate_batch_report" : {
+      "status" : "load_dependent",
+      "latency" : "1506ms"
+    }
+  }
+}
