@@ -1,0 +1,9 @@
+target/
+output/
+*.class
+*.jar
+*.war
+.env
+*.env
+application-local.yml
+.DS_Store

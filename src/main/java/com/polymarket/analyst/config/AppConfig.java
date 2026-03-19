@@ -17,8 +17,8 @@ public class AppConfig {
     @Bean
     public RestTemplate restTemplate(RestTemplateBuilder builder) {
         return builder
-                .connectTimeout(Duration.ofMillis(requestTimeoutMs))
-                .readTimeout(Duration.ofMillis(requestTimeoutMs))
+                .setConnectTimeout(Duration.ofMillis(requestTimeoutMs))
+                .setReadTimeout(Duration.ofMillis(requestTimeoutMs))
                 .build();
     }
 }
